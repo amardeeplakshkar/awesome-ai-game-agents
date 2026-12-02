@@ -1,6 +1,6 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-21-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
 A curated list of AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents.
 
@@ -41,8 +41,10 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Seele AI](https://www.seeles.ai/c/ai-game-maker) | AI game maker that generates a complete playable 2D or 3D game with export to Unity and Three.js. |
 | [Manus Game Dev](https://manus.im/tools/ai-game-builder) | AI game builder in Manus that makes a playable browser game from a prompt, then tunes and publishes it. |
 | [Higgsfield Playable](https://higgsfield.ai/blog/higgsfield-playable-ads-and-games) | Higgsfield tool that generates playable 2D and 3D games from a description, on Higgsfield or through Claude. |
+| [The Sandbox Studio](https://create.sandbox.game) | AI-native platform to build, host and publish multiplayer browser games from prompts or AI coding tools. |
 
 ## Engine AI Agents
+
 
 | Tool | What it does |
 | --- | --- |
