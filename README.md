@@ -1,6 +1,6 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-22-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
 A curated list of AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents.
 
@@ -26,6 +26,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Bitmagic GDK](https://bitmagic.ai/gdk/) | Game development kit for agents that scaffolds a real 3D game and ships it to a shareable link. |
 | [Gamemancer](https://gamemancer.gamemagic.org/) | Desktop AI studio that turns a prompt into a playable WebGL game and exports to web, Unity or mobile. |
 | [Shiny Gen](https://shinygen.ai/ai-game-maker?lang=en) | AI game maker where an agent builds, plays and fixes games on Godot and retro engines. |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | Open-source harness that turns a topic into a playable browser learning game built and verified with your coding agent. |
 
 ## Prompt-to-Playable Platforms
 
