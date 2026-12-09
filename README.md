@@ -1,6 +1,6 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
 A curated list of AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents.
 
@@ -44,6 +44,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Higgsfield Playable](https://higgsfield.ai/blog/higgsfield-playable-ads-and-games) | Higgsfield tool that generates playable 2D and 3D games from a description, on Higgsfield or through Claude. |
 | [The Sandbox Studio](https://create.sandbox.game) | AI-native platform to build, host and publish multiplayer browser games from prompts or AI coding tools. |
 | [Pillowfort](https://labs.google.com/pillowfort/about) | Google Labs experimental canvas that turns a plain language idea into a playable 2D or 3D game you can edit and share. |
+| [Roblox Build](https://create.roblox.com/docs/ai/build) | Roblox AI game maker in the app that turns a text prompt into a playable game you can test, refine and publish. |
 
 ## Engine AI Agents
 
