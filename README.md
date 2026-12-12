@@ -1,6 +1,6 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-26-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
 A curated list of AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents.
 
@@ -56,6 +56,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Unity AI Tools](https://unity.com/features/ai) | Unity in-editor AI assistant, MCP server and agent plugin for building games in Unity 6. |
 | [RoCode](https://www.rocode.app/) | AI agent for Roblox Studio that writes Luau and builds features in your open place. |
 | [Buildbox](https://www.buildbox.com) | No-code game maker with AI tools for building and publishing 2D and 3D mobile games. |
+| [Unreal Assistant](https://www.unrealengine.com/feed?tags=unreal-engine-5-9) | Unreal Engine 5.9 in-editor AI assistant and Unreal MCP that let Claude Code, Codex and Cursor build inside Unreal Editor |
 
 ## Contributing
 
