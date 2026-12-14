@@ -2,9 +2,9 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
-A curated list of AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents.
+AI game agents: 27 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
 
-## Why This List
+## Why This List - AI Game Makers and Prompt-to-Playable Tools
 
 AI game agents can now build a whole playable game, not just art or code snippets. This list collects agent game studios, prompt-to-playable platforms and engine AI agents that turn a description into a game you can play, test and share. It focuses on tools that build complete games, not asset-only generators. Each entry is one line: name, what it does, and link.
 
@@ -13,6 +13,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 - Agent Game Studios
 - Prompt-to-Playable Platforms
 - Engine AI Agents
+- Related Lists
 - Contributing
 - License
 
@@ -58,6 +59,19 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [RoCode](https://www.rocode.app/) | AI agent for Roblox Studio that writes Luau and builds features in your open place. |
 | [Buildbox](https://www.buildbox.com) | No-code game maker with AI tools for building and publishing 2D and 3D mobile games. |
 | [Unreal Assistant](https://www.unrealengine.com/feed?tags=unreal-engine-5-9) | Unreal Engine 5.9 in-editor AI assistant and Unreal MCP that let Claude Code, Codex and Cursor build inside Unreal Editor |
+
+## Related Lists
+
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI agents and agent frameworks
+- [awesome-ai-agent-3d-tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - 3D tools for AI agents
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - video tools for coding agents
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Claude Code agent skills
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - remote coding agents
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor coding plugins
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs with no credit card required
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing tools
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI for agents
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - weekend project ideas
 
 ## Contributing
 
