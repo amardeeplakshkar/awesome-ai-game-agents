@@ -1,8 +1,8 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-28-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
-AI game agents: 27 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
+AI game agents: 28 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
 
 ## Why This List - AI Game Makers and Prompt-to-Playable Tools
 
@@ -48,6 +48,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Pillowfort](https://labs.google.com/pillowfort/about) | Google Labs experimental canvas that turns a plain language idea into a playable 2D or 3D game you can edit and share. |
 | [Roblox Build](https://create.roblox.com/docs/ai/build) | Roblox AI game maker in the app that turns a text prompt into a playable game you can test, refine and publish. |
 | [Google Playground](https://playground.google) | Google experimental platform that turns typed or spoken prompts into browser games you can play, share and publish. |
+| [Kubee](https://kubee.ai) | LightSpeed AI game platform that turns a text prompt into a playable browser game you can publish and let others remix. |
 
 ## Engine AI Agents
 
