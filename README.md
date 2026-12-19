@@ -1,8 +1,8 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
-AI game agents: 30 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
+AI game agents: 31 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
 
 ## Why This List - AI Game Makers and Prompt-to-Playable Tools
 
@@ -29,6 +29,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Shiny Gen](https://shinygen.ai/ai-game-maker?lang=en) | AI game maker where an agent builds, plays and fixes games on Godot and retro engines. |
 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | Open-source harness that turns a topic into a playable browser learning game built and verified with your coding agent. |
 | [OhMyGame](https://github.com/WhiteTowerAI/ohmygame) | Open-source studio where an agent designs, builds, play-tests and publishes a game from one description |
+| [Satura Space](https://github.com/saturadev/satura-space) | Free open-source AI game studio on real Unity where Claude Code, Codex and Cursor build the game while you play it live and tune it in Unity's Inspector. |
 
 ## Prompt-to-Playable Platforms
 
@@ -52,7 +53,6 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Mable](https://mable.gg/ai-game-maker) | Browser AI game studio that builds a playable phone game from a description, with generated art and sound and one-click publishing. |
 
 ## Engine AI Agents
-
 
 | Tool | What it does |
 | --- | --- |
