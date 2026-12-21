@@ -10,12 +10,12 @@ AI game agents can now build a whole playable game, not just art or code snippet
 
 ## Contents
 
-- Agent Game Studios
-- Prompt-to-Playable Platforms
-- Engine AI Agents
-- Related Lists
-- Contributing
-- License
+- [Agent Game Studios](#agent-game-studios) (9)
+- [Prompt-to-Playable Platforms](#prompt-to-playable-platforms) (16)
+- [Engine AI Agents](#engine-ai-agents) (6)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Agent Game Studios
 
