@@ -65,16 +65,16 @@ AI game agents can now build a whole playable game, not just art or code snippet
 
 ## Related Lists
 
-- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI agents and agent frameworks
-- [awesome-ai-agent-3d-tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - 3D tools for AI agents
-- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - video tools for coding agents
-- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Claude Code agent skills
-- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - remote coding agents
-- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor coding plugins
-- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs with no credit card required
-- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing tools
-- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI for agents
-- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - weekend project ideas
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI agents and agent frameworks
+- [awesome-ai-agent-3d-tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - 45 3D tools for AI agents
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 65 video tools for coding agents
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 74 Claude Code agent skills
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 60 remote coding agents
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 39 Cursor coding plugins
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 60 best free LLM APIs with no credit card required
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - 27 AI image editing tools
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for agents
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 44 weekend project ideas
 
 ## Contributing
 
