@@ -1,8 +1,8 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
-AI game agents: 31 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
+AI game agents: 32 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
 
 ## Why This List - AI Game Makers and Prompt-to-Playable Tools
 
@@ -12,7 +12,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 
 - [Agent Game Studios](#agent-game-studios) (9)
 - [Prompt-to-Playable Platforms](#prompt-to-playable-platforms) (16)
-- [Engine AI Agents](#engine-ai-agents) (6)
+- [Engine AI Agents](#engine-ai-agents) (7)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -62,6 +62,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Buildbox](https://www.buildbox.com) | No-code game maker with AI tools for building and publishing 2D and 3D mobile games. |
 | [Unreal Assistant](https://www.unrealengine.com/feed?tags=unreal-engine-5-9) | Unreal Engine 5.9 in-editor AI assistant and Unreal MCP that let Claude Code, Codex and Cursor build inside Unreal Editor |
 | [Godot AI](https://github.com/hi-godot/godot-ai) | Free open-source MCP server that lets Claude Code, Codex and Cursor build scenes and edit scripts in a running Godot editor. |
+| [MartLLM Roblox skill](https://martllm.com/docs/mcp?ref=agent:ai-game-agents#skills) | /roblox skill in the MartLLM MCP server that has your AI agent plan, build and play-test a game in your own Roblox Studio through Studio's MCP server, with 3D models, pictures, music and sounds made on MartLLM (paid, priced before it spends). |
 
 ## Related Lists
 
