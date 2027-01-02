@@ -1,8 +1,8 @@
 # 🎮 Awesome AI Game Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-game-agents)
 
-AI game agents: 31 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
+AI game agents: 33 curated AI game agents and AI game studios that build playable games from a prompt, for AI game development with Claude Code, Codex, Cursor and other coding agents. For game developers and creators who want a prompt-to-playable workflow; every entry is verified before listing.
 
 ## Why This List - AI Game Makers and Prompt-to-Playable Tools
 
@@ -10,8 +10,8 @@ AI game agents can now build a whole playable game, not just art or code snippet
 
 ## Contents
 
-- [Agent Game Studios](#agent-game-studios) (9)
-- [Prompt-to-Playable Platforms](#prompt-to-playable-platforms) (16)
+- [Agent Game Studios](#agent-game-studios) (10)
+- [Prompt-to-Playable Platforms](#prompt-to-playable-platforms) (17)
 - [Engine AI Agents](#engine-ai-agents) (6)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -30,6 +30,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | Open-source harness that turns a topic into a playable browser learning game built and verified with your coding agent. |
 | [OhMyGame](https://github.com/WhiteTowerAI/ohmygame) | Open-source studio where an agent designs, builds, play-tests and publishes a game from one description |
 | [Satura Space](https://github.com/saturadev/satura-space) | Free open-source AI game studio on real Unity where Claude Code, Codex and Cursor build the game while you play it live and tune it in Unity's Inspector. |
+| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Free MIT agent skills that turn a prompt into 2D game art, spritesheets, animation and whole playable browser games, for Claude Code, Codex, Grok and Antigravity - needs a paid AI subscription. |
 
 ## Prompt-to-Playable Platforms
 
@@ -51,6 +52,7 @@ AI game agents can now build a whole playable game, not just art or code snippet
 | [Google Playground](https://playground.google) | Google experimental platform that turns typed or spoken prompts into browser games you can play, share and publish. |
 | [Kubee](https://kubee.ai) | LightSpeed AI game platform that turns a text prompt into a playable browser game you can publish and let others remix. |
 | [Mable](https://mable.gg/ai-game-maker) | Browser AI game studio that builds a playable phone game from a description, with generated art and sound and one-click publishing. |
+| [Meshy Land](https://meshy.land) | Free browser arcade of 3D games built end to end by Meshy Agent from prompts, with the Meshy Agent desktop app to build and publish your own - 100 free credits a month, no card. |
 
 ## Engine AI Agents
 
